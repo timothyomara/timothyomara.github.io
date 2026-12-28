@@ -1,0 +1,225 @@
+// Edit this file to maintain the profile, projects, awards and news.
+window.ACADEMIC = {
+  "name": "Dr.nat.techn. Timothy OMARA",
+  "affiliation": "Assistant Lecturer · Department of Chemistry · Makerere University, Uganda",
+  "headline": "Analytical chemistry for a healthier environment.",
+  "summary": "I investigate emerging contaminants at the intersection of analytical chemistry, environmental sustainability and food safety, with a particular focus on micro- and nanoplastics in East Africa.",
+  "portrait": "assets/portrait.webp",
+  "cv": "assets/cv.pdf",
+  "email": "timothy.omara@mak.ac.ug",
+  "profiles": [
+    {
+      "label": "ORCID",
+      "url": "https://orcid.org/0000-0002-0175-1055"
+    },
+    {
+      "label": "Google Scholar",
+      "url": "https://scholar.google.com/citations?user=S6S7G3oAAAAJ&hl=en"
+    },
+    {
+      "label": "ResearchGate",
+      "url": "https://www.researchgate.net/profile/Timothy-Omara"
+    },
+    {
+      "label": "Makerere profile",
+      "url": "https://cns.mak.ac.ug/member/mr-omara-timothy/"
+    }
+  ],
+  "biography": "I am an Assistant Lecturer in the Department of Chemistry, College of Natural Sciences, at Makerere University, Uganda. My doctoral research at BOKU University, Vienna, focused on complementary microplastics analysis in complex environmental matrices using micro-Fourier transform infrared spectroscopy (µ-FTIR) and pyrolysis gas chromatography–mass spectrometry (Pyr-GC-MS). I develop reliable analytical workflows, generate evidence for environmental monitoring and strengthen research collaboration across East Africa.",
+  "experience": "Previously, I served as a Standards Officer (Analyst) and Deputy-in-Charge of the Chemistry Division, Food Safety Laboratories, at the Uganda National Bureau of Standards, and worked in industrial quality control and production chemistry. My interests connect analytical and environmental chemistry with food toxicology.",
+  "education": [
+    {
+      "year": "2026",
+      "degree": "Dr.nat.techn.",
+      "institution": "BOKU University, Vienna, Austria"
+    },
+    {
+      "year": "2021",
+      "degree": "MSc, Analytical Chemistry",
+      "institution": "Moi University, Kenya"
+    },
+    {
+      "year": "2017",
+      "degree": "BSc, Technology–Chemistry (First class honours)",
+      "institution": "Kyambogo University, Uganda"
+    }
+  ],
+  "research": [
+    {
+      "icon": "particles",
+      "title": "Micro- and nanoplastics",
+      "text": "Occurrence, polymer identification, environmental fate and exposure in freshwater systems, biota and food."
+    },
+    {
+      "icon": "spectrum",
+      "title": "Analytical chemistry",
+      "text": "Complementary µ-FTIR and Pyr-GC-MS workflows, method validation, QA/QC and quantitative characterisation."
+    },
+    {
+      "icon": "water",
+      "title": "Environmental contaminants",
+      "text": "Water quality, potentially toxic elements and organic pollutants, with an emphasis on East African environments."
+    },
+    {
+      "icon": "flask",
+      "title": "Food safety & remediation",
+      "text": "Food-associated contaminants, exposure assessment and sustainable removal strategies for polluted water."
+    }
+  ],
+  "publications": [],
+  "projects": [
+    {
+      "status": "Doctoral research · Completed",
+      "title": "Microplastics in Lake Victoria",
+      "text": "Complementary spectroscopic and thermoanalytical methods applied to water, fish and other aquatic matrices; part of the APPEAR-funded ECSDevelop project.",
+      "url": "https://oead.at/de/kooperationen/internationale-hochschulkooperationen/austrian-partnership-programme-in-higher-education-research-for-development-appear/news/article/2025/05/phd-research-on-microplastics-in-lake-victoria-fish",
+      "link": "Project background"
+    },
+    {
+      "status": "Research direction",
+      "title": "Microplastics remediation",
+      "text": "Investigating adsorbent-based approaches to removing polyethylene microplastics from contaminated water.",
+      "url": "",
+      "link": ""
+    }
+  ],
+  "grants": [
+    {
+      "date": "December 2026",
+      "title": "Researcher Collaborations Grant",
+      "funder": "Royal Society of Chemistry",
+      "amount": "£4,930",
+      "text": "Awarded to support regional research collaboration on harmonising microplastics methodologies and reporting in East Africa."
+    },
+    {
+      "date": "August 2026",
+      "title": "Best Poster Award · SDG 3: Good Health and Wellbeing",
+      "funder": "7th Commonwealth Chemistry Posters",
+      "amount": "£200",
+      "text": "Recognition for a poster contribution at the Commonwealth Chemistry Posters event."
+    },
+    {
+      "date": "February 2026",
+      "title": "Vice Chancellor’s Excellence Award · Early Career Research",
+      "funder": "Makerere University",
+      "amount": "",
+      "text": "76th Graduation Ceremony."
+    },
+    {
+      "date": "January 2025",
+      "title": "Vice Chancellor’s Excellence Award · Early Career Research",
+      "funder": "Makerere University",
+      "amount": "",
+      "text": "75th Graduation Ceremony."
+    },
+    {
+      "date": "2023–2026",
+      "title": "APPEAR doctoral scholarship",
+      "funder": "Austrian Partnership Programme in Higher Education and Research for Development",
+      "amount": "",
+      "text": "Doctoral research at BOKU University within the Environmental Chemistry for Sustainable Development (ECSDevelop) project."
+    },
+    {
+      "date": "March 2022",
+      "title": "Ethnopharmacology 2022 Travel Grant",
+      "funder": "International Congress of International Society for Ethnopharmacology",
+      "amount": "",
+      "text": "Support for the Young Researcher Forum in Taichung, Taiwan."
+    },
+    {
+      "date": "June 2021",
+      "title": "Article of the Year 2020 Award",
+      "funder": "International Journal of Microbiology",
+      "amount": "",
+      "text": "Award for the review of aflatoxins in Uganda."
+    },
+    {
+      "date": "August 2019",
+      "title": "ACE II PTRE MSc scholarship",
+      "funder": "Inter-University Council for East Africa / World Bank",
+      "amount": "",
+      "text": "Support for MSc Analytical Chemistry at Moi University, Kenya."
+    },
+    {
+      "date": "June 2014",
+      "title": "Government of Uganda undergraduate scholarship",
+      "funder": "Government of Uganda",
+      "amount": "",
+      "text": "Support for BSc Technology–Chemistry at Kyambogo University."
+    }
+  ],
+  "supervision": [
+    {
+      "title": "Analytical methods & mentorship",
+      "text": "Mentoring junior staff and postgraduate researchers in microplastics analysis of water and biota."
+    }
+  ],
+  "news": [
+    {
+      "date": "21 December 2026",
+      "title": "RSC Researcher Collaborations Grant awarded",
+      "text": "Awarded £4,930 by the Royal Society of Chemistry for regional collaboration on microplastics analytical methodologies and reporting.",
+      "url": ""
+    },
+    {
+      "date": "December 2026",
+      "title": "Doctoral degree completed at BOKU University",
+      "text": "Doctor of Natural Resources and Life Sciences (Dr.nat.techn.) in Vienna, Austria.",
+      "url": ""
+    },
+    {
+      "date": "27 November 2026",
+      "title": "Austrian Microplastic Summit",
+      "text": "Research contribution on complementary microplastics analysis in Lake Victoria surface water and fish at the University of Vienna.",
+      "url": ""
+    },
+    {
+      "date": "14 October 2026",
+      "title": "Invited guest lecture in Indonesia",
+      "text": "“Microplastics: Knowns and known unknowns” at the Faculty of Fisheries and Marine, Airlangga University, Surabaya.",
+      "url": ""
+    },
+    {
+      "date": "14 August 2026",
+      "title": "New research on microplastics in endemic Lake Victoria fish",
+      "text": "Published in Environmental Monitoring and Assessment.",
+      "url": "https://doi.org/10.1007/s10661-026-15765-5"
+    }
+  ],
+  "memberships": [
+    "Royal Society of Chemistry · since January 2023",
+    "German Chemical Society · since January 2025",
+    "American Chemical Society · since September 2025"
+  ],
+  "editorial": [
+    "Academic Editor, PeerJ · since September 2025",
+    "Editorial Review Board, Natural Product Communications · since September 2024",
+    "Academic Editor, PLOS ONE · since April 2023"
+  ],
+  "conferences": [
+    {
+      "year": "2026",
+      "title": "Austrian Microplastic Summit",
+      "place": "University of Vienna, Vienna, Austria · 27 November",
+      "text": "Microplastics in Lake Victoria surface water and fish: Complementary insights from µ-FTIR and pyrolysis GC-MS analysis."
+    },
+    {
+      "year": "2026",
+      "title": "Pyro2026 · 25th International Symposium on Analytical and Applied Pyrolysis",
+      "place": "Pisa, Italy · 7–11 June",
+      "text": "Overcoming matrix and oligomer interferences in pyrolysis GC-MS analysis of microplastics in animal tissue."
+    },
+    {
+      "year": "2025",
+      "title": "MicroplasticDays 2025",
+      "place": "University of Ljubljana, Slovenia · 25–27 March",
+      "text": "Spatiotemporal dynamics and trophic transfer of microplastics in some endemic fish species of Lake Victoria."
+    },
+    {
+      "year": "2025",
+      "title": "ANAKON 2025",
+      "place": "Leipzig University, Germany · 10–13 March",
+      "text": "Microplastic analysis by complementary analytical techniques: µ-FTIR and pyrolysis GC-MS."
+    }
+  ]
+};
