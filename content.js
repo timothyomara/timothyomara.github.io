@@ -1,11 +1,10 @@
-// Edit this file to maintain the profile, projects, awards and news.
+// Edit this file to maintain the profile, projects, awards, gallery and news.
 window.ACADEMIC = {
-  "name": "Dr.nat.techn. Timothy OMARA",
+  "name": "Dr. Timothy OMARA",
   "affiliation": "Assistant Lecturer · Department of Chemistry · Makerere University, Uganda",
   "headline": "Analytical chemistry for a healthier environment.",
   "summary": "I investigate emerging contaminants at the intersection of analytical chemistry, environmental sustainability and food safety, with a particular focus on micro- and nanoplastics in East Africa.",
   "portrait": "assets/portrait.webp",
-  "cv": "assets/cv.pdf",
   "email": "timothy.omara@mak.ac.ug",
   "profiles": [
     {
@@ -36,12 +35,12 @@ window.ACADEMIC = {
     {
       "year": "2021",
       "degree": "MSc, Analytical Chemistry",
-      "institution": "Moi University, Kenya"
+      "institution": "Moi University, Eldoret, Kenya"
     },
     {
       "year": "2017",
       "degree": "BSc, Technology–Chemistry (First class honours)",
-      "institution": "Kyambogo University, Uganda"
+      "institution": "Kyambogo University, Kampala, Uganda"
     }
   ],
   "research": [
@@ -68,6 +67,14 @@ window.ACADEMIC = {
   ],
   "publications": [],
   "projects": [
+    {
+      "status": "Ongoing research",
+      "title": "Biomonitoring of (micro)plastics in marabou storks",
+      "scientificName": "Leptoptilos crumenifer",
+      "text": "Investigating marabou storks as biomonitors of plastic and microplastic contamination in the environment.",
+      "url": "",
+      "link": ""
+    },
     {
       "status": "Doctoral research · Completed",
       "title": "Microplastics in Lake Victoria",
@@ -96,7 +103,13 @@ window.ACADEMIC = {
       "title": "Best Poster Award · SDG 3: Good Health and Wellbeing",
       "funder": "7th Commonwealth Chemistry Posters",
       "amount": "£200",
-      "text": "Recognition for a poster contribution at the Commonwealth Chemistry Posters event."
+      "text": "Awarded for the following poster presentation:",
+      "poster": {
+        "authors": "Kumenya HO, Nalumansi I, Kiganda I, Omara T, Ntambi E.",
+        "title": "Urban exposure to toxic metals in rapidly growing African cities: Evidence from street dust in Mbarara city, Uganda.",
+        "event": "The 7th Commonwealth Chemistry Posters, 24th June 2026.",
+        "organiser": "The Royal Society of Chemistry, UK."
+      }
     },
     {
       "date": "February 2026",
@@ -158,11 +171,11 @@ window.ACADEMIC = {
     {
       "date": "21 December 2026",
       "title": "RSC Researcher Collaborations Grant awarded",
-      "text": "Awarded £4,930 by the Royal Society of Chemistry for regional collaboration on microplastics analytical methodologies and reporting.",
+      "text": "Awarded £4,930 by the Royal Society of Chemistry for a regional collaboration workshop on microplastics analytical methodologies and reporting.",
       "url": ""
     },
     {
-      "date": "December 2026",
+      "date": "17 December 2026",
       "title": "Doctoral degree completed at BOKU University",
       "text": "Doctor of Natural Resources and Life Sciences (Dr.nat.techn.) in Vienna, Austria.",
       "url": ""
@@ -192,6 +205,11 @@ window.ACADEMIC = {
     "American Chemical Society · since September 2025"
   ],
   "editorial": [
+    {
+      "period": "June 2023–March 2026",
+      "role": "Academic Editor",
+      "journal": "Journal of Food Quality (Wiley)"
+    },
     "Academic Editor, PeerJ · since September 2025",
     "Editorial Review Board, Natural Product Communications · since September 2024",
     "Academic Editor, PLOS ONE · since April 2023"
@@ -221,5 +239,30 @@ window.ACADEMIC = {
       "place": "Leipzig University, Germany · 10–13 March",
       "text": "Microplastic analysis by complementary analytical techniques: µ-FTIR and pyrolysis GC-MS."
     }
-  ]
+  ],
+  "gallery": [
+    {
+      "image": "assets/marabou-stork-retouched.png",
+      "alt": "Marabou stork standing in green vegetation",
+      "caption": "Marabou stork (Leptoptilos crumenifer), the focus of ongoing biomonitoring research on plastics and microplastics.",
+      "credit": "Timothy Omara"
+    },
+    {
+      "image": "assets/marabou-fecal-pellets-retouched.png",
+      "alt": "Four foil-covered glass beakers containing collected marabou stork fecal pellets",
+      "caption": "Collected marabou stork fecal pellets for (micro)plastic biomonitoring research. Retouched for illustration.",
+      "credit": "Timothy Omara"
+    },
+    {
+      "image": "assets/microplasticdays-ljubljana-2025.webp",
+      "alt": "Participants seated in a lecture theatre at MicroplasticDays 2025",
+      "caption": "MicroplasticDays 2025, University of Ljubljana, Slovenia, 25–27 March 2025."
+    },
+    {
+      "image": "assets/article-of-the-year-2020.webp",
+      "alt": "Hindawi Article of the Year 2020 award badge",
+      "caption": "Article of the Year 2020 Award, International Journal of Microbiology, awarded in 2021 for research on aflatoxins in Uganda."
+    }
+  ],
+  "portraitName": "Dr. Timothy OMARA (Dr.nat.techn.)"
 };

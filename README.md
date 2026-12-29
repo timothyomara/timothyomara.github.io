@@ -1,4 +1,4 @@
-# Dr.nat.techn. Timothy OMARA — Personal academic website
+# Dr. Timothy OMARA — Personal academic website
 
 This is a static, responsive website. No paid hosting, build process, database,
 account integration, or external JavaScript library is required.
@@ -14,7 +14,7 @@ public GitHub repository until you approve the content for public release.
 1. Review the biographical details, grant information in
    content.js. The bibliography contains all 52 journal publications and 4 book chapters listed in the submitted CV; selected conference and award highlights are displayed.
 2. Your supplied portrait is included as assets/portrait.webp.
-3. A public-facing CV is included as assets/cv.pdf; the personal phone number, date of birth, personal email and referee contact information have been removed.
+3. No CV PDF is included in this website package.
 4. The institutional email is included. Never add private mobile numbers, student IDs or unpublished confidential material.
 5. Verify that every listed item can be shared publicly. Review the website again.
    The grant and event dates were supplied by you; institutional profile, public
@@ -55,7 +55,7 @@ between objects. New publication categories are picked up automatically.
 For a correct news order, place newer items first. Empty optional URL fields
 hide their link buttons. Avoid smart quotes around JavaScript strings.
 
-For changes to photos or CV, upload the replacement to assets/ (or use a new
+For changes to photos, upload the replacement to assets/ (or use a new
 filename and change the corresponding content.js path).
 For design changes, edit style.css. app.js handles content display, publication
 filters and responsive navigation; typically you won't need to edit it.
@@ -82,5 +82,24 @@ alteration from the supplied published PDFs. Both are credited to Omara et al.
 card. The other selected papers remain in the complete 56-entry bibliography.
 Images are stored locally in assets/ and can be updated in publications.js.
 The website corrects the fish article volume to 198 and the Ankole cattle article
-volume to 149 according to the publishers; the public-facing PDF retains the
-supplied CV bibliography wording.
+volume to 149 according to the publishers; the bibliography retains the corrected publisher details.
+
+## Updating your existing GitHub Pages website (version 7)
+Use GitHub Desktop to open the existing cloned repository. Copy only index.html,
+content.js, app.js and style.css from this updated package into the repository
+root, replacing the old versions. README.md is optional. Do not delete the
+Google Search Console verification file or other files already in the repository.
+Remove the previously published assets/cv.pdf from the cloned repository before
+committing. This removes the current public file, but copies can remain in Git
+history, caches or downloads.
+Review the changes, commit to main, and push origin when you approve publication.
+
+## Research photo gallery
+The gallery contains four supplied research and academic images and is hidden automatically if empty. The two marabou study photographs are AI-retouched for website illustration only; keep the originals as scientific records. Copy an approved
+photo into assets/ and add an object to the gallery array in content.js, e.g.:
+    {"image":"assets/marabou-stork-01.jpg","alt":"Marabou stork during field research","caption":"Biomonitoring research on marabou storks","credit":"Timothy Omara"}
+Use the actual photo details and credit; do not publish sensitive research
+locations, identifiable participants without permission, or images you cannot
+share. Add a comma between additional photo objects.
+
+For version 7, also copy the four new gallery images from assets/ to the existing assets/ folder. Review the conference image for publication permission before pushing.

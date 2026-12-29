@@ -16,11 +16,10 @@ const icon=name=>`<svg class="research-icon" viewBox="0 0 48 48" fill="none" str
 ["name","affiliation","headline","summary","biography","experience"].forEach(k=>fill(k,data[k]));
 const links=data.profiles.map(p=>external(p.url,p.label)).join("");
 $("profile-links").innerHTML=links;$("contact-links").innerHTML=links;
-if(safeUrl(data.portrait)){let image=document.createElement("img");image.src=data.portrait;image.alt="Portrait of Dr. Timothy Omara";image.addEventListener("load",()=>{$("hero-image").classList.add("portrait");$("hero-image").setAttribute("aria-label",image.alt);$("hero-image").append(image);$("visual-caption").innerHTML="<span>DR. TIMOTHY OMARA</span><strong>Makerere University</strong>";});}
+if(safeUrl(data.portrait)){let image=document.createElement("img");image.src=data.portrait;image.alt="Portrait of Dr. Timothy OMARA";image.addEventListener("load",()=>{$("hero-image").classList.add("portrait");$("hero-image").setAttribute("aria-label",image.alt);$("hero-image").append(image);$("visual-caption").innerHTML=`<strong>${esc(data.portraitName||data.name)}</strong><span class="portrait-affiliation">Makerere University</span>`;});}
 else {let image=new Image();image.onload=()=>{$("hero-image").classList.add("with-image");$("hero-image").setAttribute("aria-label","Illustrative laboratory scene, not an actual research facility");$("visual-caption").innerHTML="<span>ILLUSTRATIVE RESEARCH IMAGE</span><strong>From the laboratory to Lake Victoria.</strong>";};image.src="assets/research-hero.png";}
-if(safeUrl(data.cv)){$("cv-link").href=data.cv;$("cv-link").textContent="Download CV";$("cv-link").setAttribute("download","");}
-$("portrait-note").textContent=[!data.portrait?"Professional portrait":null,!data.cv?"current CV":null].filter(Boolean).join(" and ")+(data.portrait&&data.cv?"":" to be added.");
-if(data.portrait&&data.cv)$("portrait-note").hidden=true;
+$("portrait-note").textContent=data.portrait?"":"Professional portrait to be added.";
+$("portrait-note").hidden=!!data.portrait;
 if(data.email && /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(data.email)){$("email-link").innerHTML=`<a class="text-link" href="mailto:${esc(data.email)}">${esc(data.email)}</a>`;}
 $("education").innerHTML=data.education.map(x=>`<div class="education-item"><span>${esc(x.year)}</span><div><strong>${esc(x.degree)}</strong><p>${esc(x.institution)}</p></div></div>`).join("");
 $("research-grid").innerHTML=data.research.map(x=>`<article class="research-card">${icon(x.icon)}<h3>${esc(x.title)}</h3><p>${esc(x.text)}</p></article>`).join("");
@@ -30,7 +29,7 @@ ${x.image?`<figure class="featured-figure"><a href="${esc(x.doi)}" target="_blan
 <div class="featured-content"><div class="pub-category">${esc(x.topic)} · ${x.year}</div><h3>${esc(x.title)}</h3><p class="pub-meta">${authorText(x.authors)}</p><p class="pub-meta"><em>${esc(x.journal)}</em></p><p class="feature-summary">${esc(x.summary)}</p>${external(x.doi,"Read article","text-link")}</div></article>`).join("");
 document.querySelectorAll('.featured-figure img').forEach(img=>{const fallback=img.parentElement.querySelector('.image-fallback'); const failed=()=>{img.hidden=true;fallback.style.display='grid';};img.addEventListener('error',failed);if(img.complete&&!img.naturalWidth)failed();});
 $("memberships").innerHTML=data.memberships.map(x=>`<li>${esc(x)}</li>`).join("");
-$("editorial").innerHTML=data.editorial.map(x=>`<li>${esc(x)}</li>`).join("");
+$("editorial").innerHTML=data.editorial.map(x=>typeof x==="string"?`<li>${esc(x)}</li>`:`<li>${esc(x.period)}. <em>${esc(x.role)}</em>, ${esc(x.journal)}.</li>`).join("");
 $("conference-list").innerHTML=data.conferences.map(x=>`<article class="conference"><span>${esc(x.year)}</span><div><h3>${esc(x.title)}</h3><p class="pub-meta">${esc(x.place)}</p><p>${esc(x.text)}</p></div></article>`).join("");
 const topics=[...new Set(data.publications.map(x=>x.category))].sort();
 const years=[...new Set(data.publications.map(x=>x.year))].sort((a,b)=>b-a);
@@ -44,8 +43,11 @@ function renderPublications(){
  $("pub-list").innerHTML=rows.length?rows.slice(0,limit).map(x=>`<article class="pub-item"><div class="pub-year">${esc(x.year)}</div><div><div class="pub-category">${esc(x.category)}</div><h3 class="pub-title">${esc(x.title)}</h3><p class="pub-meta">${authorText(x.authors)}</p><p class="pub-meta">${esc(x.journal)}</p></div>${external(x.doi,"View publication","button light")}</article>`).join(""):'<p>No publications match this search. Try another term or reset the filters.</p>';
 }
 function resetPublications(){limit=10;renderPublications();} $("pub-search").addEventListener("input",resetPublications);$("pub-topic").addEventListener("change",resetPublications);$("pub-year").addEventListener("change",resetPublications);$("show-more").addEventListener("click",()=>{limit+=10;renderPublications();});renderPublications();
-$("project-list").innerHTML=data.projects.map(x=>`<article class="project-card"><div class="status">${esc(x.status)}</div><h3>${esc(x.title)}</h3><p>${esc(x.text)}</p>${external(x.url,x.link,"text-link")}</article>`).join("");
-$("grant-list").innerHTML=data.grants.map(x=>`<article class="grant-card"><div class="grant-date">${esc(x.date)}</div><h4>${esc(x.title)}</h4><strong>${esc(x.funder)}</strong>${x.amount?`<div class="grant-amount">${esc(x.amount)}</div>`:""}<p>${esc(x.text)}</p></article>`).join("");
+$("project-list").innerHTML=data.projects.map(x=>`<article class="project-card"><div class="status">${esc(x.status)}</div><h3>${esc(x.title)}${x.scientificName?` (<i>${esc(x.scientificName)}</i>)`:""}</h3><p>${esc(x.text)}</p>${external(x.url,x.link,"text-link")}</article>`).join("");
+const gallery=(data.gallery||[]).filter(x=>safeUrl(x.image));
+$("research-gallery").hidden=!gallery.length;
+$("gallery-list").innerHTML=gallery.map(x=>`<figure class="gallery-card"><a href="${esc(x.image)}" target="_blank" rel="noopener noreferrer"><img src="${esc(x.image)}" alt="${esc(x.alt||x.caption||"Research activity photograph")}" loading="lazy"></a>${x.caption?`<figcaption>${esc(x.caption)}${x.credit?`<small>Photo: ${esc(x.credit)}</small>`:""}</figcaption>`:""}</figure>`).join("");
+$("grant-list").innerHTML=data.grants.map(x=>`<article class="grant-card"><div class="grant-date">${esc(x.date)}</div><h4>${esc(x.title)}</h4><strong>${esc(x.funder)}</strong>${x.amount?`<div class="grant-amount">${esc(x.amount)}</div>`:""}<p>${esc(x.text)}</p>${x.poster?`<p class="poster-citation">${esc(x.poster.authors).replace(/\bOmara T\b/g,"<u>Omara T</u>")} ${esc(x.poster.title)} In: <i>${esc(x.poster.event)}</i> <i>${esc(x.poster.organiser)}</i></p>`:""}</article>`).join("");
 $("student-list").innerHTML=data.supervision.map(x=>`<article class="student-card"><h3>${esc(x.title)}</h3><p>${esc(x.text)}</p></article>`).join("");
 $("news-list").innerHTML=data.news.map(x=>`<article class="news-item"><time>${esc(x.date)}</time><div><h3>${esc(x.title)}</h3><p>${esc(x.text)}</p>${external(x.url,"Read publication","text-link")}</div></article>`).join("");
 fill("year",new Date().getFullYear());
