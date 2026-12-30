@@ -221,7 +221,10 @@ window.PUBLICATIONS = [
     "authors": "Barasa SS, Ntie-Kang F, The SAFARI Consortium (Wambu E, Metuge J, Kedi PBE, Amewu R, Shadrack DM, Barasa DT, Omara T, Mwasi M)",
     "title": "Sustainably addressing Africa’s antimicrobial pollution crisis",
     "journal": "Nature Reviews Earth & Environment 5, 837–838",
-    "doi": "https://doi.org/10.1038/s43017-024-00618-x"
+    "doi": "https://doi.org/10.1038/s43017-024-00618-x",
+    "featuredRank": 3,
+    "topic": "Antimicrobial pollution",
+    "summary": "A contribution from the SAFARI Consortium addressing sustainable responses to antimicrobial pollution in Africa."
   },
   {
     "year": 2024,

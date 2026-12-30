@@ -24,12 +24,30 @@ if(data.email && /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(data.email)){$("email-link").
 $("education").innerHTML=data.education.map(x=>`<div class="education-item"><span>${esc(x.year)}</span><div><strong>${esc(x.degree)}</strong><p>${esc(x.institution)}</p></div></div>`).join("");
 $("research-grid").innerHTML=data.research.map(x=>`<article class="research-card">${icon(x.icon)}<h3>${esc(x.title)}</h3><p>${esc(x.text)}</p></article>`).join("");
 const featured=data.publications.filter(x=>x.featuredRank).sort((a,b)=>a.featuredRank-b.featuredRank);
-$("featured-list").innerHTML=featured.map(x=>`<article class="featured-card">
-${x.image?`<figure class="featured-figure"><a href="${esc(x.doi)}" target="_blank" rel="noopener noreferrer"><img src="${esc(x.image)}" alt="${esc(x.caption)}" loading="lazy" referrerpolicy="no-referrer"><span class="image-fallback">View original figure on the publisher's website</span></a><figcaption>${esc(x.caption)}<br><span>${esc(x.credit)} · <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">Licence</a></span></figcaption></figure>`:`<div class="figure-pending"><div class="figure-info"><span>${esc(x.caption||"Article figure to be added")}</span><a href="${esc(x.figureSource||x.doi)}" target="_blank" rel="noopener noreferrer">${x.figureSource?"View original figure":"View original paper"}</a></div></div>`}
+$("featured-list").innerHTML=featured.map(x=>`<article class="featured-card${x.image?"":" featured-text-only"}">
+${x.image?`<figure class="featured-figure"><a href="${esc(x.doi)}" target="_blank" rel="noopener noreferrer"><img src="${esc(x.image)}" alt="${esc(x.caption)}" loading="lazy" referrerpolicy="no-referrer"><span class="image-fallback">View original figure on the publisher's website</span></a><figcaption>${esc(x.caption)}<br><span>${esc(x.credit)} · <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">Licence</a></span></figcaption></figure>`:""}
 <div class="featured-content"><div class="pub-category">${esc(x.topic)} · ${x.year}</div><h3>${esc(x.title)}</h3><p class="pub-meta">${authorText(x.authors)}</p><p class="pub-meta"><em>${esc(x.journal)}</em></p><p class="feature-summary">${esc(x.summary)}</p>${external(x.doi,"Read article","text-link")}</div></article>`).join("");
 document.querySelectorAll('.featured-figure img').forEach(img=>{const fallback=img.parentElement.querySelector('.image-fallback'); const failed=()=>{img.hidden=true;fallback.style.display='grid';};img.addEventListener('error',failed);if(img.complete&&!img.naturalWidth)failed();});
 $("memberships").innerHTML=data.memberships.map(x=>`<li>${esc(x)}</li>`).join("");
 $("editorial").innerHTML=data.editorial.map(x=>typeof x==="string"?`<li>${esc(x)}</li>`:`<li><em>${esc(x.role)}</em>, ${esc(x.journal)}. ${esc(x.period)}.</li>`).join("");
+// Presentation citations: bold Timothy Omara and underline the nominated presenter.
+const presentationAuthors=x=>(x.authors||"").split(",").map(a=>{
+ const name=a.trim();let out=esc(name);
+ if(/^Omara(?: T)?$/i.test(name))out=`<strong>${out}</strong>`;
+ if(name===x.presenter)out=`<u>${out}</u>`;
+ return out;
+}).join(", ");
+const presentationTitle=x=>{
+ let title=esc(x.title);
+ for(const term of x.italicTerms||[])title=title.replace(esc(term),`<i>${esc(term)}</i>`);
+ return title;
+};
+const presentationEvent=x=>{
+ const event=esc(x.event);
+ const link=x.url&&/^https?:\/\//i.test(x.url)?`<a href="${esc(x.url)}" target="_blank" rel="noopener noreferrer">${event}</a>`:event;
+ return `<i>${link}, ${esc(x.date)}. ${esc(x.venue)}.</i>`;
+};
+$("presentation-list").innerHTML=(data.conferencePresentations||[]).map(x=>`<article class="conference presentation"><span>${esc(x.year)}</span><div><h3>${presentationTitle(x)}</h3>${x.authors?`<p class="presentation-authors">${presentationAuthors(x)}.</p>`:""}<p class="presentation-event">In: ${presentationEvent(x)}</p></div></article>`).join("");
 $("conference-list").innerHTML=data.conferences.map(x=>`<article class="conference"><span>${esc(x.year)}</span><div><h3>${esc(x.title)}</h3><p class="pub-meta">${esc(x.place)}</p><p>${esc(x.text)}</p></div></article>`).join("");
 const topics=[...new Set(data.publications.map(x=>x.category))].sort();
 const years=[...new Set(data.publications.map(x=>x.year))].sort((a,b)=>b-a);

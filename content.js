@@ -206,27 +206,32 @@ window.ACADEMIC = {
   ],
   "editorial": [
     {
-      "period": "June 2023–March 2026",
       "role": "Academic Editor",
-      "journal": "Journal of Food Quality (Wiley)"
+      "journal": "Journal of Food Quality (Wiley)",
+      "period": "June 2023–March 2026"
     },
-    "Academic Editor, PeerJ · since September 2025",
-    "Editorial Review Board, Natural Product Communications · since September 2024",
-    "Academic Editor, PLOS ONE · since April 2023"
+    {
+      "role": "Academic Editor",
+      "journal": "PeerJ",
+      "period": "Since September 2025"
+    },
+    {
+      "role": "Academic Editor",
+      "journal": "PeerJ Analytical Chemistry",
+      "period": "May 2023–December 2025"
+    },
+    {
+      "role": "Editorial Review Board Member",
+      "journal": "Natural Product Communications (SAGE)",
+      "period": "Since September 2024"
+    },
+    {
+      "role": "Academic Editor",
+      "journal": "PLOS ONE",
+      "period": "Since April 2023"
+    }
   ],
   "conferences": [
-    {
-      "year": "2026",
-      "title": "Austrian Microplastic Summit",
-      "place": "University of Vienna, Vienna, Austria · 27 November",
-      "text": "Microplastics in Lake Victoria surface water and fish: Complementary insights from µ-FTIR and pyrolysis GC-MS analysis."
-    },
-    {
-      "year": "2026",
-      "title": "Pyro2026 · 25th International Symposium on Analytical and Applied Pyrolysis",
-      "place": "Pisa, Italy · 7–11 June",
-      "text": "Overcoming matrix and oligomer interferences in pyrolysis GC-MS analysis of microplastics in animal tissue."
-    },
     {
       "year": "2025",
       "title": "4th microONE Summit on Microplastics & Health",
@@ -238,18 +243,6 @@ window.ACADEMIC = {
       "title": "NETmicroplastic Conference and MiniFair",
       "place": "Universitäts- und Forschungszentrum Tulln, Austria · 6 November",
       "text": "Attended in person to discuss the challenge of microplastics in soils."
-    },
-    {
-      "year": "2025",
-      "title": "MicroplasticDays 2025",
-      "place": "University of Ljubljana, Slovenia · 25–27 March",
-      "text": "Spatiotemporal dynamics and trophic transfer of microplastics in some endemic fish species of Lake Victoria."
-    },
-    {
-      "year": "2025",
-      "title": "ANAKON 2025",
-      "place": "Leipzig University, Germany · 10–13 March",
-      "text": "Microplastic analysis by complementary analytical techniques: µ-FTIR and pyrolysis GC-MS."
     }
   ],
   "gallery": [
@@ -304,6 +297,140 @@ window.ACADEMIC = {
       "type": "RSC Researcher Collaborations Grant workshop",
       "location": "Makerere University, Kampala, Uganda",
       "text": "Supported by the Royal Society of Chemistry Researcher Collaborations Grant."
+    }
+  ],
+  "conferencePresentations": [
+    {
+      "year": "2026",
+      "title": "Microplastics in Lake Victoria surface water and fish: Complementary insights from µ-FTIR and pyrolysis GC-MS analysis",
+      "event": "Austrian Microplastic Summit",
+      "date": "27 November 2026",
+      "venue": "University of Vienna, Vienna, Austria"
+    },
+    {
+      "year": "2026",
+      "authors": "Atumanye C, Bbumba S, Nsubuga H, Kiganda I, Omara T, Kwetegyeka J",
+      "presenter": "Atumanye C",
+      "title": "Egg shell-activated carbon from water hyacinth for heavy metal removal from wastewater: Isotherm and kinetic studies",
+      "event": "The 7th Commonwealth Chemistry Posters",
+      "date": "25 June 2026",
+      "venue": "The Royal Society of Chemistry, UK"
+    },
+    {
+      "year": "2026",
+      "authors": "Kumenya HO, Nalumansi I, Kiganda I, Omara T, Ntambi E",
+      "presenter": "Omara T",
+      "title": "Urban exposure to toxic metals in rapidly growing African cities: Evidence from street dust in Mbarara city, Uganda",
+      "event": "The 7th Commonwealth Chemistry Posters",
+      "date": "24 June 2026",
+      "venue": "The Royal Society of Chemistry, UK"
+    },
+    {
+      "year": "2026",
+      "title": "Overcoming matrix and oligomer interferences in pyrolysis GC-MS analysis of microplastics in animal tissue",
+      "event": "Pyro2026 · 25th International Symposium on Analytical and Applied Pyrolysis",
+      "date": "7–11 June 2026",
+      "venue": "Pisa, Italy"
+    },
+    {
+      "year": "2025",
+      "authors": "Nagawa CB, Kitiibwa IS, Mubiru D, Syofuna A, Kyarimpa CM, Omara T, Mwavu EN, Kizito SS",
+      "presenter": "Nagawa CB",
+      "title": "Chemical composition of turpentine from Ugandan Pinus caribaea resins",
+      "event": "NAPRECA 2025 International Symposium on Natural Products Research",
+      "date": "3 November 2025",
+      "venue": "Makerere University, Uganda",
+      "italicTerms": [
+        "Pinus caribaea"
+      ]
+    },
+    {
+      "year": "2025",
+      "authors": "Ebbu E, Nalumansi I, Omara T, Ntambi E",
+      "presenter": "Omara T",
+      "title": "Toxic legacy: Heavy metals in Kiteezi landfill’s leachates, water, sediments and Colocasia esculenta before the 2024 tragic collapse",
+      "event": "The 6th Commonwealth Chemistry Posters",
+      "date": "2 October 2025",
+      "venue": "The Royal Society of Chemistry, UK",
+      "italicTerms": [
+        "Colocasia esculenta"
+      ]
+    },
+    {
+      "year": "2025",
+      "authors": "Abaho I, Kwikiriza G, Tibihika PD, Izaara AA, Atukwatse F, Omara T, Nattabi JK, Kasozi N, Curto M, Melcher A, Meimberg H",
+      "presenter": "Abaho I",
+      "title": "Exploring the genetic diversity and population structure of Nile tilapia Oreochromis niloticus to advance selective breeding in Uganda",
+      "event": "The World Aquaculture Safari 2025",
+      "date": "24–27 June 2025",
+      "venue": "Munyonyo, Entebbe, Uganda",
+      "italicTerms": [
+        "Oreochromis niloticus"
+      ],
+      "url": "http://wasblobstorage.blob.core.windows.net/meeting-abstracts/AFRAQ25AbstractsBook.pdf"
+    },
+    {
+      "year": "2025",
+      "authors": "Omara, Benetková B, Sumerskii I, Rosenau T, Nagawa CB, Böhmdorfer S",
+      "presenter": "Omara",
+      "title": "Spatiotemporal dynamics and trophic transfer of microplastics in some endemic fish species of Lake Victoria",
+      "event": "MicroplasticDays 2025",
+      "date": "25–27 March 2025",
+      "venue": "University of Ljubljana, Ljubljana, Slovenia"
+    },
+    {
+      "year": "2025",
+      "authors": "Omara, Benetková B, Rosenau T, Nagawa CB, Böhmdorfer S",
+      "presenter": "Omara",
+      "title": "Microplastic analysis by complementary analytical techniques: µ-FTIR and pyrolysis GC-MS",
+      "event": "ANAKON 2025",
+      "date": "10–13 March 2025",
+      "venue": "Leipzig University, Leipzig, Germany"
+    },
+    {
+      "year": "2024",
+      "authors": "Tenywa R, Omara T, Kwikiriza G, Angiro C, Ntambi E",
+      "presenter": "Omara T",
+      "title": "Spring water quality in the African Great Lakes Region: An insight from Uganda",
+      "event": "The 5th Commonwealth Chemistry Posters",
+      "date": "11–12 September 2024",
+      "venue": "The Royal Society of Chemistry, UK"
+    },
+    {
+      "year": "2023",
+      "authors": "Ocakacon S, Nyenje PM, Kalibbala HM, Nagawa CB, Omara T, Kyarimpa C, Lugasi SO, Ssebugere P",
+      "presenter": "Ocakacon S",
+      "title": "Urban drainage channels as microplastic pollution hotspots into Lake Victoria, East Africa",
+      "event": "The 3rd DIFENEW Student International Conference",
+      "date": "5 December 2023",
+      "venue": "University of Novi Sad, Serbia"
+    },
+    {
+      "year": "2023",
+      "authors": "Nimusiima D, Byamugisha D, Omara T, Ntambi E",
+      "presenter": "Omara T",
+      "title": "Physicochemical and microbial quality of water from the Ugandan stretch of Kagera transboundary river",
+      "event": "The 4th Commonwealth Chemistry Posters",
+      "date": "4–5 October 2023",
+      "venue": "The Royal Society of Chemistry, UK"
+    },
+    {
+      "year": "2023",
+      "authors": "Baguma G, Omara T, Onen P, Marti EJ",
+      "presenter": "Baguma G",
+      "title": "Heavy metal contamination from an exoreic African Great Lakes’ shore (Port Bell, Lake Victoria), Uganda",
+      "event": "The 27th Annual Green Chemistry & Engineering Conference",
+      "date": "16 June 2023",
+      "venue": "ACS Green Chemistry Institute, Long Beach, CA, USA"
+    },
+    {
+      "year": "2022",
+      "authors": "Omara T, Kiprop AK",
+      "presenter": "Omara T",
+      "title": "The future of ethnopharmacology in East Africa: Some examples on the current status, challenges and opportunities",
+      "event": "The 21st International Congress of International Society for Ethnopharmacology",
+      "date": "30 May 2022",
+      "venue": "Taichung, Taiwan"
     }
   ]
 };

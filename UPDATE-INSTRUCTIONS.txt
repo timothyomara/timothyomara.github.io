@@ -1,17 +1,19 @@
-Conference and profile update — timothyomara.com
+Publications and conference presentations update — timothyomara.com
 
-1. Extract the ZIP outside your repository.
-2. Copy index.html, content.js and app.js to your existing website repository
-   root, replacing the three previous files.
-3. Merge the assets folder into the repository's existing assets folder.
-   Do not delete or replace the entire existing assets folder. The package
-   includes two new conference photos and the two earlier Lake Victoria photos.
-4. Leave style.css, publications.js, the remaining images, CNAME, sitemap.xml,
-   robots.txt, Google verification files, social-preview.jpg and .git intact.
-5. In GitHub Desktop, review the changes, Commit to main, then Push origin.
-6. When GitHub Pages has finished deploying, open https://timothyomara.com/
-   and refresh.
+1. Extract this ZIP outside your existing website repository.
+2. Copy index.html, app.js, content.js, publications.js and style.css into the
+   repository root, replacing the previous five files.
+3. Merge the included assets folder (the four photos from the previous
+   updates) into your existing assets folder. Do not remove other images.
+4. Keep CNAME, sitemap.xml, robots.txt, Google verification files,
+   social-preview.jpg, all other assets and .git intact.
+5. Open index.html locally to review the featured publications, editorial
+   memberships and conference presentations.
+6. In GitHub Desktop, commit to main and Push origin.
 
-Maintain profile copy, conference records, gallery and workshop details in
-content.js. The static introduction in index.html also reflects the new text
-for search engines and visitors without JavaScript.
+Maintain full conference citations in content.js (conferencePresentations).
+The presenter field is underlined; Timothy Omara is automatically bolded.
+Conference attendances are separate in content.js (conferences).
+Maintain publications and featuredRank in publications.js.
+All 56 partial-selection publications, eight gallery photographs and the
+upcoming workshop are retained.
