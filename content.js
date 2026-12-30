@@ -250,8 +250,18 @@ window.ACADEMIC = {
     {
       "image": "assets/marabou-fecal-pellets-retouched.png",
       "alt": "Four foil-covered glass beakers containing collected marabou stork fecal pellets",
-      "caption": "Collected marabou stork fecal pellets for (micro)plastic biomonitoring research. Retouched for illustration.",
+      "caption": "Collected marabou stork fecal pellets for (micro)plastic biomonitoring research.",
       "credit": "Timothy Omara"
+    },
+    {
+      "image": "assets/katosi-water-quality.webp",
+      "alt": "Handheld multiparameter water-quality meter during field sampling at Katosi, Lake Victoria",
+      "caption": "In situ measurement of water-quality parameters at Katosi, Lake Victoria, Uganda."
+    },
+    {
+      "image": "assets/ripon-surface-water-trawling.webp",
+      "alt": "Surface-water trawl deployed alongside a boat at Ripon, Lake Victoria",
+      "caption": "Surface-water trawling for microplastics sampling at Ripon, Lake Victoria, Uganda."
     },
     {
       "image": "assets/microplasticdays-ljubljana-2025.webp",
