@@ -45,10 +45,10 @@ const presentationTitle=x=>{
 const presentationEvent=x=>{
  const event=esc(x.event);
  const link=x.url&&/^https?:\/\//i.test(x.url)?`<a href="${esc(x.url)}" target="_blank" rel="noopener noreferrer">${event}</a>`:event;
- return `<i>${link}, ${esc(x.date)}. ${esc(x.venue)}.</i>`;
+ return `<i>${link}, ${esc(x.date)}. ${esc(x.venue)}.${x.presented?` Presented ${esc(x.presented)}.`:""}</i>`;
 };
 $("presentation-list").innerHTML=(data.conferencePresentations||[]).map(x=>`<article class="conference presentation"><span>${esc(x.year)}</span><div><h3>${presentationTitle(x)}</h3>${x.authors?`<p class="presentation-authors">${presentationAuthors(x)}.</p>`:""}<p class="presentation-event">In: ${presentationEvent(x)}</p></div></article>`).join("");
-$("conference-list").innerHTML=data.conferences.map(x=>`<article class="conference"><span>${esc(x.year)}</span><div><h3>${esc(x.title)}</h3><p class="pub-meta">${esc(x.place)}</p><p>${esc(x.text)}</p></div></article>`).join("");
+$("conference-list").innerHTML=data.conferences.map(x=>`<article class="conference"><span>${esc(x.year)}</span><div><h3>${safeUrl(x.url)?external(x.url,x.title,"text-link"):esc(x.title)}</h3><p class="pub-meta">${esc(x.place)}</p><p>${esc(x.text)}</p></div></article>`).join("");
 const topics=[...new Set(data.publications.map(x=>x.category))].sort();
 const years=[...new Set(data.publications.map(x=>x.year))].sort((a,b)=>b-a);
 $("pub-year").innerHTML+=years.map(x=>`<option value="${x}">${x}</option>`).join("");

@@ -237,14 +237,23 @@ window.ACADEMIC = {
     {
       "year": "2025",
       "title": "4th microONE Summit on Microplastics & Health",
-      "place": "Josephinum, Vienna, Austria · 27 November",
-      "text": "Attended in person at the historic Josephinum under the theme “Pioneering Discoveries and Future Directions”."
+      "place": "Josephinum, Vienna, Austria · 27 November 2025",
+      "text": "Center for Biomarker Research in Medicine (CBmed). Attended in person at the historic Josephinum under the theme “Pioneering Discoveries and Future Directions”.",
+      "url": "https://www.bnn.at/events/4th-microone-summit-on-microplastics-health/"
     },
     {
       "year": "2025",
-      "title": "NETmicroplastic Conference and MiniFair",
-      "place": "Universitäts- und Forschungszentrum Tulln, Austria · 6 November",
-      "text": "Attended in person to discuss the challenge of microplastics in soils."
+      "title": "NETmicroplastic Conference & Mini fair",
+      "place": "UFT Tulln, Austria · 6 November 2025",
+      "text": "The Austrian Institute of Technology. Attended in person to discuss the challenge of microplastics in soils.",
+      "url": "https://www.net-microplastic.eu/"
+    },
+    {
+      "year": "2024",
+      "title": "6th International European Polysaccharide Network of Excellence (EPNOE) Junior Scientist Meeting",
+      "place": "BOKU University, Vienna, Austria · 4–6 September 2024",
+      "text": "Organised by the Institute of Chemistry of Renewable Resources, BOKU University, Vienna, Austria.",
+      "url": "https://www.epnoe.eu/juniorscientistmeetinghome/"
     }
   ],
   "gallery": [
@@ -315,7 +324,10 @@ window.ACADEMIC = {
       "title": "Microplastics in Lake Victoria surface water and fish: Complementary insights from µ-FTIR and pyrolysis GC-MS analysis",
       "event": "Austrian Microplastic Summit",
       "date": "27 November 2026",
-      "venue": "University of Vienna, Vienna, Austria"
+      "venue": "University of Vienna, Vienna, Austria",
+      "authors": "Omara T, Benetková B, Sumerskii I, Ssebugere P, Kyarimpa C, Lugasi S, Rosenau T, Nagawa C, Böhmdorfer S",
+      "presenter": "Böhmdorfer S",
+      "url": "https://www.aminar.at/wp-content/uploads/2026/11/AMINAR-Microplastic-Summit-2026-Abstract-Book.pdf"
     },
     {
       "year": "2026",
@@ -338,9 +350,12 @@ window.ACADEMIC = {
     {
       "year": "2026",
       "title": "Overcoming matrix and oligomer interferences in pyrolysis GC-MS analysis of microplastics in animal tissue",
-      "event": "Pyro2026 · 25th International Symposium on Analytical and Applied Pyrolysis",
+      "event": "Pyro2026: The 25th International Symposium on Analytical and Applied Pyrolysis",
       "date": "7–11 June 2026",
-      "venue": "Pisa, Italy"
+      "venue": "Polo della Memoria San Rossore 1938, Pisa, Italy",
+      "authors": "Omara T, Benetková B, Sumerskii I, Rosenau T, Nagawa CB, Böhmdorfer S",
+      "presenter": "Böhmdorfer S",
+      "url": "https://pyro26.dcci.unipi.it/images/PYRO2026_Proceedings%20_%20Book_of_Abstracts_final.pdf"
     },
     {
       "year": "2025",
@@ -381,21 +396,23 @@ window.ACADEMIC = {
     },
     {
       "year": "2025",
-      "authors": "Omara, Benetková B, Sumerskii I, Rosenau T, Nagawa CB, Böhmdorfer S",
-      "presenter": "Omara",
+      "authors": "Omara T, Benetková B, Sumerskii I, Rosenau T, Nagawa CB, Böhmdorfer S",
+      "presenter": "Omara T",
       "title": "Spatiotemporal dynamics and trophic transfer of microplastics in some endemic fish species of Lake Victoria",
       "event": "MicroplasticDays 2025",
       "date": "25–27 March 2025",
-      "venue": "University of Ljubljana, Ljubljana, Slovenia"
+      "venue": "University of Ljubljana, Ljubljana, Slovenia",
+      "url": "https://planterastics.fkkt.uni-lj.si/wp-content/uploads/2025/04/BOOK-OF-ABSTRACTS.pdf"
     },
     {
       "year": "2025",
-      "authors": "Omara, Benetková B, Rosenau T, Nagawa CB, Böhmdorfer S",
-      "presenter": "Omara",
+      "authors": "Omara T, Benetková B, Rosenau T, Nagawa CB, Böhmdorfer S",
+      "presenter": "Omara T",
       "title": "Microplastic analysis by complementary analytical techniques: µ-FTIR and pyrolysis GC-MS",
       "event": "ANAKON 2025",
       "date": "10–13 March 2025",
-      "venue": "Leipzig University, Leipzig, Germany"
+      "venue": "Leipzig University, Leipzig, Germany",
+      "url": "https://www.gdch.de/fileadmin/downloads/Netzwerk_und_Strukturen/Fachgruppen/Analytische_Chemie/Mitteilungsblatt/AC02-2025_Internet.pdf"
     },
     {
       "year": "2024",
@@ -431,7 +448,25 @@ window.ACADEMIC = {
       "title": "Heavy metal contamination from an exoreic African Great Lakes’ shore (Port Bell, Lake Victoria), Uganda",
       "event": "The 27th Annual Green Chemistry & Engineering Conference",
       "date": "16 June 2023",
-      "venue": "ACS Green Chemistry Institute, Long Beach, CA, USA"
+      "venue": "ACS Green Chemistry Institute, Long Beach, California, USA"
+    },
+    {
+      "year": "2023",
+      "authors": "Baguma G, Omara T, Onen P, Marti EJ",
+      "title": "Assessment of contamination levels of potentially toxic elements in the sediments of an urban industrial and fish landing site in Uganda [Poster]",
+      "event": "World Environmental & Water Resources Congress 2023",
+      "date": "21–25 May 2023",
+      "venue": "American Society of Civil Engineers, Henderson, Nevada, USA",
+      "presenter": "Baguma G"
+    },
+    {
+      "year": "2023",
+      "authors": "Deffar SS, Kumar A, Muliwa A, Pili NN, Omara T",
+      "title": "Bioethanol production from thermochemically-pretreated water hyacinth via partially consolidated bioprocessing with isolated thermophilic microbial consortium from Kenya",
+      "event": "From Laboratory to Industry: Green Chemistry for a Circular Economy",
+      "date": "18 May 2023",
+      "venue": "Virtual seminar, Dnyanprassarak Mandal’s College and Research Centre, Goa University, Assagao, Bardez Goa, India",
+      "presenter": "Omara T"
     },
     {
       "year": "2022",
@@ -441,6 +476,51 @@ window.ACADEMIC = {
       "event": "The 21st International Congress of International Society for Ethnopharmacology",
       "date": "30 May 2022",
       "venue": "Taichung, Taiwan"
+    },
+    {
+      "year": "2021",
+      "authors": "Obakiro SB, Kiprop A, KO’wino I, Kigondu E, Odero MP, Omara T, Bunalema L",
+      "title": "Ethnobotany, ethnopharmacology and phytochemistry of traditional medicinal plants used in the management of symptoms of tuberculosis in East Africa: a systematic review",
+      "event": "Reimaging the Natural Products Industry in Africa (RNPIA)-2021 Conference",
+      "date": "5 July 2021",
+      "venue": "Makerere University, Kampala, Uganda",
+      "presenter": "Obakiro SB"
+    },
+    {
+      "year": "2020",
+      "authors": "Obakiro SB, Kiprop A, Kigondu E, Ko’wino I, Odero MP, Manyim S, Omara T, Gavamukulya Y, Bunalema L, Namukobe J",
+      "title": "Traditional medicinal uses, phytoconstituents, bioactivities and toxicities of Erythrina abyssinica Lam. ex DC. (Fabaceae): a systematic review",
+      "event": "Natural Products Research Network for Eastern and Central Africa Uganda Chapter (NAPRECA-U)",
+      "date": "24 September 2020",
+      "venue": "Virtual research seminar",
+      "presenter": "Obakiro SB",
+      "italicTerms": [
+        "Erythrina abyssinica"
+      ]
+    },
+    {
+      "year": "2020",
+      "authors": "Kirima JM, Omara T",
+      "title": "Chemical composition and insecticidal activity of Pinus caribaea Morelet var. hondurensis needles against Sitophilus zeamais Motschulsky and Callosobruchus maculatus Fabricius",
+      "event": "International Conference on Phytochemistry, Textiles & Renewable Energy for Sustainable Development",
+      "date": "12–14 August 2020",
+      "venue": "Moi University, Eldoret, Kenya",
+      "italicTerms": [
+        "Pinus caribaea",
+        "hondurensis",
+        "Sitophilus zeamais",
+        "Callosobruchus maculatus"
+      ],
+      "presented": "13 August 2020"
+    },
+    {
+      "year": "2020",
+      "authors": "Omara T, Jepchirchir A, Maiyo A, Kiptui BJ, Nyangena DM, Nteziyaremye P, Karanja LN",
+      "title": "Kenyan Antivenin Plants: Ethnobotany and Future Perspectives",
+      "event": "International Conference on Phytochemistry, Textiles & Renewable Energy for Sustainable Development",
+      "date": "12–14 August 2020",
+      "venue": "Moi University, Eldoret, Kenya",
+      "presented": "12 August 2020"
     }
   ]
 };
