@@ -1,0 +1,34 @@
+SEO update for Dr. Timothy OMARA — timothyomara.com
+
+This is a patch for website Version 7, not a full website replacement.
+1. Extract this ZIP. Open GitHub Desktop, select timothyomara.github.io,
+   then Repository > Show in Explorer.
+2. Copy index.html, sitemap.xml and robots.txt into the repository root.
+   Replace index.html. Copy assets/social-preview.jpg into the existing
+   assets folder (merge, do not replace the folder).
+3. Keep all other files, including CNAME (custom domain), .git, .nojekyll,
+   anyone's existing Google verification HTML files, app.js, content.js and
+   publications.js. Do not create a new repository or change DNS settings.
+4. Review the changes in GitHub Desktop. Commit to main and Push origin.
+5. When the deployment succeeds, open https://timothyomara.com/sitemap.xml,
+   https://timothyomara.com/robots.txt and
+   https://timothyomara.com/assets/social-preview.jpg to check they load.
+6. In Google Search Console select the new domain property, click Sitemaps
+   and submit https://timothyomara.com/sitemap.xml (or sitemap.xml if the
+   interface already shows the full URL prefix).
+7. Use URL Inspection for https://timothyomara.com/ and Test Live URL to
+   confirm crawlability; request indexing once if needed after deployment.
+8. Test link previews with LinkedIn Post Inspector and Facebook Sharing
+   Debugger. WhatsApp caches previews and may not refresh immediately.
+
+The website is one HTML page with anchor links, so the sitemap correctly
+contains only the canonical homepage. The existing bio/affiliation is included
+in initial HTML as well as the editable JS for crawlers; if you later revise
+these fields in content.js, update the initial HTML and structured metadata too.
+No user tracking, analytics, accounts, or paid services are introduced.
+Search engines and social platforms may choose different snippets or cached
+images; these updates do not guarantee ranking or indexing.
+
+Documentation:
+https://developers.google.com/search/docs/crawling-indexing/sitemaps/build-sitemap
+https://developers.google.com/search/docs/appearance/structured-data/profile-page
