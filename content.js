@@ -1,9 +1,9 @@
-// Edit this file to maintain the profile, projects, awards, gallery and news.
+// Edit this file to maintain the profile, projects, awards, gallery, upcoming events and news.
 window.ACADEMIC = {
   "name": "Dr. Timothy OMARA",
   "affiliation": "Assistant Lecturer · Department of Chemistry · Makerere University, Uganda",
-  "headline": "Analytical chemistry for a healthier environment.",
-  "summary": "I investigate emerging contaminants at the intersection of analytical chemistry, environmental sustainability and food safety, with a particular focus on micro- and nanoplastics in East Africa.",
+  "headline": "Analytical chemistry for a healthier environment",
+  "summary": "I investigate emerging contaminants at the intersection of analytical chemistry, environmental sustainability and food safety, with a keen interest on micro- and nanoplastics in complex environmental, biological and related matrices.",
   "portrait": "assets/portrait.webp",
   "email": "timothy.omara@mak.ac.ug",
   "profiles": [
@@ -229,6 +229,18 @@ window.ACADEMIC = {
     },
     {
       "year": "2025",
+      "title": "4th microONE Summit on Microplastics & Health",
+      "place": "Josephinum, Vienna, Austria · 27 November",
+      "text": "Attended in person at the historic Josephinum under the theme “Pioneering Discoveries and Future Directions”."
+    },
+    {
+      "year": "2025",
+      "title": "NETmicroplastic Conference and MiniFair",
+      "place": "Universitäts- und Forschungszentrum Tulln, Austria · 6 November",
+      "text": "Attended in person to discuss the challenge of microplastics in soils."
+    },
+    {
+      "year": "2025",
       "title": "MicroplasticDays 2025",
       "place": "University of Ljubljana, Slovenia · 25–27 March",
       "text": "Spatiotemporal dynamics and trophic transfer of microplastics in some endemic fish species of Lake Victoria."
@@ -264,6 +276,16 @@ window.ACADEMIC = {
       "caption": "Surface-water trawling for microplastics sampling at Ripon, Lake Victoria, Uganda."
     },
     {
+      "image": "assets/microone-summit-vienna-2025.webp",
+      "alt": "Sign for the fourth microONE Summit on Microplastics and Health at the Josephinum in Vienna",
+      "caption": "4th microONE Summit on Microplastics & Health, Josephinum, Vienna, Austria, 27 November 2025."
+    },
+    {
+      "image": "assets/netmicroplastic-tulln-2025.png",
+      "alt": "NETmicroplastic conference banner and meeting venue in Tulln",
+      "caption": "NETmicroplastic Conference and MiniFair, Universitäts- und Forschungszentrum Tulln, Austria, 6 November 2025."
+    },
+    {
       "image": "assets/microplasticdays-ljubljana-2025.webp",
       "alt": "Participants seated in a lecture theatre at MicroplasticDays 2025",
       "caption": "MicroplasticDays 2025, University of Ljubljana, Slovenia, 25–27 March 2025."
@@ -274,5 +296,14 @@ window.ACADEMIC = {
       "caption": "Article of the Year 2020 Award, International Journal of Microbiology, awarded in 2021 for research on aflatoxins in Uganda."
     }
   ],
-  "portraitName": "Dr. Timothy OMARA (Dr.nat.techn.)"
+  "portraitName": "Dr. Timothy OMARA (Dr.nat.techn.)",
+  "upcomingEvents": [
+    {
+      "date": "12–13 August 2027",
+      "title": "Towards comparable microplastics data in the East African Community: Harmonising analytical methods, quality assurance and reporting",
+      "type": "RSC Researcher Collaborations Grant workshop",
+      "location": "Makerere University, Kampala, Uganda",
+      "text": "Supported by the Royal Society of Chemistry Researcher Collaborations Grant."
+    }
+  ]
 };
