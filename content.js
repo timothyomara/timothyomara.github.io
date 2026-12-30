@@ -76,18 +76,18 @@ window.ACADEMIC = {
       "link": ""
     },
     {
-      "status": "Doctoral research · Completed",
-      "title": "Microplastics in Lake Victoria",
-      "text": "Complementary spectroscopic and thermoanalytical methods applied to water, fish and other aquatic matrices; part of the APPEAR-funded ECSDevelop project.",
-      "url": "https://oead.at/de/kooperationen/internationale-hochschulkooperationen/austrian-partnership-programme-in-higher-education-research-for-development-appear/news/article/2025/05/phd-research-on-microplastics-in-lake-victoria-fish",
-      "link": "Project background"
-    },
-    {
       "status": "Research direction",
       "title": "Microplastics remediation",
       "text": "Investigating adsorbent-based approaches to removing polyethylene microplastics from contaminated water.",
       "url": "",
       "link": ""
+    },
+    {
+      "status": "Doctoral research · Completed",
+      "title": "Microplastics in Lake Victoria",
+      "text": "Complementary spectroscopic and thermoanalytical methods applied to water, fish and other aquatic matrices; part of the APPEAR-funded ECSDevelop project.",
+      "url": "https://oead.at/de/kooperationen/internationale-hochschulkooperationen/austrian-partnership-programme-in-higher-education-research-for-development-appear/news/article/2025/05/phd-research-on-microplastics-in-lake-victoria-fish",
+      "link": "Project background"
     }
   ],
   "grants": [
@@ -144,7 +144,9 @@ window.ACADEMIC = {
       "title": "Article of the Year 2020 Award",
       "funder": "International Journal of Microbiology",
       "amount": "",
-      "text": "Award for the review of aflatoxins in Uganda."
+      "text": "Award for the review of aflatoxins in Uganda.",
+      "url": "https://doi.org/10.1155/2020/4723612",
+      "link": "Read the award-winning article"
     },
     {
       "date": "August 2019",
@@ -261,32 +263,40 @@ window.ACADEMIC = {
     {
       "image": "assets/katosi-water-quality.webp",
       "alt": "Handheld multiparameter water-quality meter during field sampling at Katosi, Lake Victoria",
-      "caption": "In situ measurement of water-quality parameters at Katosi, Lake Victoria, Uganda."
+      "caption": "In situ measurement of water-quality parameters at Katosi, Lake Victoria, Uganda.",
+      "credit": "Timothy Omara"
     },
     {
       "image": "assets/ripon-surface-water-trawling.webp",
       "alt": "Surface-water trawl deployed alongside a boat at Ripon, Lake Victoria",
-      "caption": "Surface-water trawling for microplastics sampling at Ripon, Lake Victoria, Uganda."
+      "caption": "Surface-water trawling for microplastics sampling at Ripon, Lake Victoria, Uganda.",
+      "credit": "Timothy Omara"
     },
     {
       "image": "assets/microone-summit-vienna-2025.webp",
       "alt": "Sign for the fourth microONE Summit on Microplastics and Health at the Josephinum in Vienna",
-      "caption": "4th microONE Summit on Microplastics & Health, Josephinum, Vienna, Austria, 27 November 2025."
+      "caption": "4th microONE Summit on Microplastics & Health, Josephinum, Vienna, Austria, 27 November 2025.",
+      "credit": "Timothy Omara"
     },
     {
       "image": "assets/netmicroplastic-tulln-2025.png",
       "alt": "NETmicroplastic conference banner and meeting venue in Tulln",
-      "caption": "NETmicroplastic Conference and MiniFair, Universitäts- und Forschungszentrum Tulln, Austria, 6 November 2025."
+      "caption": "NETmicroplastic Conference and MiniFair, Universitäts- und Forschungszentrum Tulln, Austria, 6 November 2025.",
+      "credit": "Timothy Omara"
     },
     {
       "image": "assets/microplasticdays-ljubljana-2025.webp",
       "alt": "Participants seated in a lecture theatre at MicroplasticDays 2025",
-      "caption": "MicroplasticDays 2025, University of Ljubljana, Slovenia, 25–27 March 2025."
+      "caption": "MicroplasticDays 2025, University of Ljubljana, Slovenia, 25–27 March 2025.",
+      "credit": "Planterastics"
     },
     {
       "image": "assets/article-of-the-year-2020.webp",
       "alt": "Hindawi Article of the Year 2020 award badge",
-      "caption": "Article of the Year 2020 Award, International Journal of Microbiology, awarded in 2021 for research on aflatoxins in Uganda."
+      "caption": "Article of the Year 2020 Award, International Journal of Microbiology, awarded in 2021 for research on aflatoxins in Uganda.",
+      "credit": "Hindawi Publishing Corporation",
+      "url": "https://doi.org/10.1155/2020/4723612",
+      "link": "Read the award-winning article"
     }
   ],
   "portraitName": "Dr. Timothy OMARA (Dr.nat.techn.)",

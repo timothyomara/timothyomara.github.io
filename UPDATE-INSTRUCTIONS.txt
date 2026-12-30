@@ -1,19 +1,7 @@
-Publications and conference presentations update — timothyomara.com
+Research projects, photo credits and award link update
 
-1. Extract this ZIP outside your existing website repository.
-2. Copy index.html, app.js, content.js, publications.js and style.css into the
-   repository root, replacing the previous five files.
-3. Merge the included assets folder (the four photos from the previous
-   updates) into your existing assets folder. Do not remove other images.
-4. Keep CNAME, sitemap.xml, robots.txt, Google verification files,
-   social-preview.jpg, all other assets and .git intact.
-5. Open index.html locally to review the featured publications, editorial
-   memberships and conference presentations.
-6. In GitHub Desktop, commit to main and Push origin.
+After extracting the ZIP, copy content.js and app.js to your existing website repository root, replacing the two old files. Leave all other files, including index.html, publications.js, style.css, CNAME, assets, sitemap.xml and robots.txt, intact. This patch assumes the previous publications and presentations update was applied.
 
-Maintain full conference citations in content.js (conferencePresentations).
-The presenter field is underlined; Timothy Omara is automatically bolded.
-Conference attendances are separate in content.js (conferences).
-Maintain publications and featuredRank in publications.js.
-All 56 partial-selection publications, eight gallery photographs and the
-upcoming workshop are retained.
+Review index.html locally, then Commit to main and Push origin in GitHub Desktop.
+
+The doctoral project is last; all eight gallery items have a photo credit; the award-winning publication is linked in the gallery caption and Grants & awards.
