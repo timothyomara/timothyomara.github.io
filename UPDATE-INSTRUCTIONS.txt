@@ -1,9 +1,5 @@
-Biography, grant, attendance and contact update
+Uniform conference attendance typography
 
-Extract the ZIP and replace index.html, content.js and app.js in your
-existing GitHub Pages repository root. Keep all other files and assets,
-including publications.js, style.css, CNAME, sitemap.xml, robots.txt,
-Google verification files and .git unchanged.
-
-This is cumulative from the previous conference links update.
-Review index.html, then Commit to main and Push origin in GitHub Desktop.
+Replace only style.css in the existing repository. All event names,
+links, dates, photos and previous content remain unchanged.
+Commit to main and Push origin. Refresh the website after deployment.

@@ -53,3 +53,28 @@
 .presentation .presentation-event{margin-top:6px}
 .presentation .presentation-event a{text-decoration:underline;text-underline-offset:3px}
 .presentation h3{overflow-wrap:anywhere}
+
+/* Attendance: linked and plain titles use identical heading typography. */
+#conference-list .conference h3 {
+  font-size: 1.15rem;
+  font-weight: 700;
+  line-height: 1.36;
+  overflow-wrap: anywhere;
+}
+#conference-list .conference h3 a.text-link {
+  display: inline;
+  font: inherit;
+  color: inherit;
+  border-bottom: 0;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+}
+#conference-list .conference h3 a.text-link:hover {
+  color: var(--green);
+}
+#conference-list .conference p {
+  font-size: 0.95rem;
+  line-height: 1.55;
+  margin-bottom: 3px;
+}
