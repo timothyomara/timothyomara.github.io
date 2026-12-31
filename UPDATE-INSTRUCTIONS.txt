@@ -1,15 +1,9 @@
-Conference citations and links update
+Biography, grant, attendance and contact update
 
-Extract this ZIP and replace content.js and app.js in the root of your
-existing GitHub Pages repository. This is a cumulative content update
-based on the previous research gallery credits update. Keep all other
-files and assets, the existing SEO files, CNAME and .git unchanged.
+Extract the ZIP and replace index.html, content.js and app.js in your
+existing GitHub Pages repository root. Keep all other files and assets,
+including publications.js, style.css, CNAME, sitemap.xml, robots.txt,
+Google verification files and .git unchanged.
 
-Open index.html to check Conference presentations and Selected conference
-attendances (in person). The 20 presentations are sorted newest first;
-all author lists and seven new event/abstract links are included, plus
-the existing World Aquaculture Safari link. The repeated ACS contribution
-was retained as a single entry. Only explicitly marked presenters are
-underlined.
-
-Commit to main and Push origin in GitHub Desktop.
+This is cumulative from the previous conference links update.
+Review index.html, then Commit to main and Push origin in GitHub Desktop.

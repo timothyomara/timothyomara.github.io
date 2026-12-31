@@ -25,7 +25,7 @@ window.ACADEMIC = {
     }
   ],
   "biography": "I am an Assistant Lecturer in the Department of Chemistry, College of Natural Sciences, at Makerere University, Uganda. My doctoral research at BOKU University, Vienna, focused on complementary microplastics analysis in complex environmental matrices using micro-Fourier transform infrared spectroscopy (µ-FTIR) and pyrolysis gas chromatography–mass spectrometry (Pyr-GC-MS). I develop reliable analytical workflows, generate evidence for environmental monitoring and strengthen research collaboration across East Africa.",
-  "experience": "Previously, I served as a Standards Officer (Analyst) and Deputy-in-Charge of the Chemistry Division, Food Safety Laboratories, at the Uganda National Bureau of Standards, and worked in industrial quality control and production chemistry. My interests connect analytical and environmental chemistry with food toxicology.",
+  "experience": "Previously, I served as a Standards Officer (Analyst) in the Chemistry Division, Food Safety Laboratories, at the Uganda National Bureau of Standards, and worked in industrial quality control and production chemistry. My interests connect analytical and environmental chemistry with food toxicology.",
   "education": [
     {
       "year": "2026",
@@ -93,7 +93,7 @@ window.ACADEMIC = {
   "grants": [
     {
       "date": "December 2026",
-      "title": "Researcher Collaborations Grant",
+      "title": "Researcher Collaborations Grant (C26-0129964610)",
       "funder": "Royal Society of Chemistry",
       "amount": "£4,930",
       "text": "Awarded to support regional research collaboration on harmonising microplastics methodologies and reporting in East Africa."
@@ -235,17 +235,87 @@ window.ACADEMIC = {
   ],
   "conferences": [
     {
+      "year": "2026",
+      "title": "The Great Lakes Microplastics Summit",
+      "place": "7–8 October 2026 · The Michigan Department of Environment, Great Lakes, and Energy, Lansing, MI, USA",
+      "text": "",
+      "theme": "Exploring the Growing Impact, Movement, Detection, And Reduction of Microplastics in Freshwater Systems"
+    },
+    {
+      "year": "2026",
+      "title": "Future of Plastic (R)evolution Conference",
+      "place": "7 October 2026 · Center ROG, Ljubljana, Slovenia",
+      "text": "",
+      "theme": "Think Deeper, Connect Broader, and Act Bolder."
+    },
+    {
+      "year": "2026",
+      "title": "Course on Water Pollution Management in Achieving SDG Target 6.3",
+      "place": "24–28 September 2026 · The UNEP-DHI Partnership Centre on Water and Environment (UNEP-DHI Centre), Agern Allé, Denmark",
+      "text": ""
+    },
+    {
+      "year": "2026",
+      "title": "The 3rd International Online Conference on Toxics",
+      "place": "9–11 September 2026 · Toxics, Basel, Switzerland",
+      "text": "",
+      "theme": "Connecting Ecosystems, Animals, and Humans: Toxicology in the One Health Era"
+    },
+    {
+      "year": "2026",
+      "title": "PFAS & Emerging Contaminants Conference",
+      "place": "7–9 July 2026 · Environment Analyst, Shrewsbury, UK",
+      "text": "",
+      "theme": "Assessing, Managing and Remediating PFAS & Emerging Contaminants",
+      "url": "https://www.home.environment-analyst.com/pfas-emerging-contaminants-2026"
+    },
+    {
+      "year": "2026",
+      "title": "InPlasTwin Summer School",
+      "place": "15–19 June 2026 · Jožef Stefan Institute, Ljubljana, Slovenia",
+      "text": "",
+      "theme": "Analytical Approaches for the Detection of Micro- and Nanoplastics in the Environment and Food"
+    },
+    {
+      "year": "2026",
+      "title": "The MicroDrink Final Conference",
+      "place": "20 May 2026 · Faculty of Mining and Geology, University of Belgrade, Serbia",
+      "text": "",
+      "theme": "MicroDrink Consortium"
+    },
+    {
+      "year": "2026",
+      "title": "The KILM Lecture",
+      "place": "16 March 2026 · Medical University of Vienna, Austria",
+      "text": "",
+      "theme": "Measuring microplastics in human blood: progress and challenges"
+    },
+    {
+      "year": "2026",
+      "title": "MicroplasticDays 2026 Conference",
+      "place": "3–5 February 2026 · Faculty of Chemistry and Chemical Technology, University of Ljubljana, Ljubljana, Slovenia",
+      "text": "",
+      "url": "https://microplasticdays.fkkt.uni-lj.si/"
+    },
+    {
+      "year": "2026",
+      "title": "PUREEF-Y–InPlasTwin Workshop",
+      "place": "19 January 2026 · The Cyprus Marine and Maritime Institute (CMMI), Larnaca, Cyprus",
+      "text": "",
+      "theme": "Advanced spectroscopic approaches for microplastic detection and characterization"
+    },
+    {
       "year": "2025",
       "title": "4th microONE Summit on Microplastics & Health",
       "place": "Josephinum, Vienna, Austria · 27 November 2025",
-      "text": "Center for Biomarker Research in Medicine (CBmed). Attended in person at the historic Josephinum under the theme “Pioneering Discoveries and Future Directions”.",
+      "text": "Center for Biomarker Research in Medicine (CBmed). Attended at the historic Josephinum under the theme “Pioneering Discoveries and Future Directions”.",
       "url": "https://www.bnn.at/events/4th-microone-summit-on-microplastics-health/"
     },
     {
       "year": "2025",
       "title": "NETmicroplastic Conference & Mini fair",
       "place": "UFT Tulln, Austria · 6 November 2025",
-      "text": "The Austrian Institute of Technology. Attended in person to discuss the challenge of microplastics in soils.",
+      "text": "The Austrian Institute of Technology. Attended to discuss the challenge of microplastics in soils.",
       "url": "https://www.net-microplastic.eu/"
     },
     {
@@ -522,5 +592,6 @@ window.ACADEMIC = {
       "venue": "Moi University, Eldoret, Kenya",
       "presented": "12 August 2020"
     }
-  ]
+  ],
+  "personalEmail": "prof.timo2018@gmail.com"
 };

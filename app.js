@@ -20,7 +20,8 @@ if(safeUrl(data.portrait)){let image=document.createElement("img");image.src=dat
 else {let image=new Image();image.onload=()=>{$("hero-image").classList.add("with-image");$("hero-image").setAttribute("aria-label","Illustrative laboratory scene, not an actual research facility");$("visual-caption").innerHTML="<span>ILLUSTRATIVE RESEARCH IMAGE</span><strong>From the laboratory to Lake Victoria.</strong>";};image.src="assets/research-hero.png";}
 $("portrait-note").textContent=data.portrait?"":"Professional portrait to be added.";
 $("portrait-note").hidden=!!data.portrait;
-if(data.email && /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(data.email)){$("email-link").innerHTML=`<a class="text-link" href="mailto:${esc(data.email)}">${esc(data.email)}</a>`;}
+const contactEmails=[data.personalEmail,data.email].filter(email=>email && /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email));
+if(contactEmails.length){$("email-link").innerHTML=contactEmails.map(email=>`<a class="text-link" href="mailto:${esc(email)}">${esc(email)}</a>`).join("<br>");}
 $("education").innerHTML=data.education.map(x=>`<div class="education-item"><span>${esc(x.year)}</span><div><strong>${esc(x.degree)}</strong><p>${esc(x.institution)}</p></div></div>`).join("");
 $("research-grid").innerHTML=data.research.map(x=>`<article class="research-card">${icon(x.icon)}<h3>${esc(x.title)}</h3><p>${esc(x.text)}</p></article>`).join("");
 const featured=data.publications.filter(x=>x.featuredRank).sort((a,b)=>a.featuredRank-b.featuredRank);
@@ -48,7 +49,7 @@ const presentationEvent=x=>{
  return `<i>${link}, ${esc(x.date)}. ${esc(x.venue)}.${x.presented?` Presented ${esc(x.presented)}.`:""}</i>`;
 };
 $("presentation-list").innerHTML=(data.conferencePresentations||[]).map(x=>`<article class="conference presentation"><span>${esc(x.year)}</span><div><h3>${presentationTitle(x)}</h3>${x.authors?`<p class="presentation-authors">${presentationAuthors(x)}.</p>`:""}<p class="presentation-event">In: ${presentationEvent(x)}</p></div></article>`).join("");
-$("conference-list").innerHTML=data.conferences.map(x=>`<article class="conference"><span>${esc(x.year)}</span><div><h3>${safeUrl(x.url)?external(x.url,x.title,"text-link"):esc(x.title)}</h3><p class="pub-meta">${esc(x.place)}</p><p>${esc(x.text)}</p></div></article>`).join("");
+$("conference-list").innerHTML=data.conferences.map(x=>`<article class="conference"><span>${esc(x.year)}</span><div><h3>${safeUrl(x.url)?external(x.url,x.title,"text-link"):esc(x.title)}</h3><p class="pub-meta">${esc(x.place)}</p>${x.theme?`<p><i>${esc(x.theme)}</i></p>`:""}${x.text?`<p>${esc(x.text)}</p>`:""}</div></article>`).join("");
 const topics=[...new Set(data.publications.map(x=>x.category))].sort();
 const years=[...new Set(data.publications.map(x=>x.year))].sort((a,b)=>b-a);
 $("pub-year").innerHTML+=years.map(x=>`<option value="${x}">${x}</option>`).join("");
